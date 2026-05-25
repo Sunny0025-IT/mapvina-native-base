@@ -335,4 +335,4 @@ results in:
 ]
 ```
 
-See https://mapvina.com/mapvina-style-spec/layers/#line-gradient to learn more about line gradients.
+See https://mapvina.io/github/mapvina-style-spec/layers/#line-gradient to learn more about line gradients.

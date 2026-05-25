@@ -17,7 +17,7 @@ Hello! Thanks for contributing.  For the fastest response and resolution, please
 
  - Check the console for relevant errors and warnings
 
- - Only post to report a bug. For feature requests, please use https://github.com/mapvina/mapvina-gl-js/issues/new?template=Feature_request.md instead.  Direct all other questions to https://stackoverflow.com/questions/tagged/mapvina-gl-js
+ - Only post to report a bug. For feature requests, please use https://github.io/github/mapvina/mapvina-gl-js/issues/new?template=Feature_request.md instead.  Direct all other questions to https://stackoverflow.com/questions/tagged/mapvina-gl-js
 
 -->
 
@@ -39,7 +39,7 @@ Providing a minimal, complete, verifiable demonstration *dramatically* improves 
 We recommend using https://jsbin.com.
 
 Consider using the non-minified version for this demo to create better error messages. 
-E.g. `<script src='https://unpkg.com/mapvina-gl@1.15.2/dist/mapvina-gl-dev.js'></script><link href='https://unpkg.com/mapvina-gl@1.15.2/dist/mapvina-gl.css' rel='stylesheet' />`
+E.g. `<script src='https://unpkg.io/github/mapvina-gl@1.15.2/dist/mapvina-gl-dev.js'></script><link href='https://unpkg.io/github/mapvina-gl@1.15.2/dist/mapvina-gl.css' rel='stylesheet' />`
 
 See https://stackoverflow.com/help/mcve for guidelines on creating an effective example.
 -->
